@@ -1,4 +1,4 @@
-{% set version = "2.3.0" %}
+{% set version = "2.3.1" %}
 
 package:
   name: f2
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/ayoisaiah/f2/archive/v{{ version }}.tar.gz
-  sha256: 79694be555070d1403ef6c935370baca4ec0dfa0ab1ce8c48a9922a72d3b3f18
+  sha256: 72544c0377a5ed99dccc9e70e235b076815fe0796df8847076eac76b71a495e0
 
 build:
   number: 0
